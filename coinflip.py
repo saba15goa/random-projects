@@ -1,22 +1,21 @@
 import random 
 
-print("vitamashot coinflip")
-pasuxi = input("ki tu ara  ").strip()
+print("lets play coinflip whana play? ")
+pasuxi = input("yes or no  ").strip()
 
-if pasuxi not in ("ki","ara"):
-   print("tu maimunoba ginda agar getamashebi ")
+if pasuxi not in ("no","yes"):
+   print("okay troll bye ")
    exit()
-elif  pasuxi == "ki" :
-   print("kai gavargzelot")
-
-elif pasuxi == "ara":
-    print( "kai tuarginda iyavi ise")
+elif  pasuxi == "yes" :
+   print("ok lets goo")
+elif pasuxi == "no":
+    print( "ok byrr")
     exit()
 
-print("airchie heads an tails")
-choose = input("heads tu tails : " )
+print(" heads or tails")
+choose = input("heads or tails : " )
 if choose not in ( "heads","tails"):
-    print ("nu maimunob")
+    print ("troll byee")
 #shansebi 
 
 coin_1 = random.choice (['heads', 'tails'])
@@ -24,24 +23,24 @@ coin_1 = random.choice (['heads', 'tails'])
 heads= "heads"
 tails  = "tails"
 
-print ("me avirchie " + coin_1)
+print ("awnser is  " + coin_1)
 
 if choose == heads and coin_1 == tails:
-   print("shen wage 50/50 ian shanshi")
+   print("you lost :((")
 
 
 elif choose == tails and coin_1 == heads:
-   print("shen wage 50/50 ian shanshi")
+   print("you losy :((")
 
 
 elif choose == tails and coin_1 == tails :
-   print ("shen moigee" )
+   print ("you wonn :))" )
 
 
 elif choose == heads and coin_1 == heads:
-   print("shen moigeeeeeeeeeee")
+   print("you won:))")
 
 else :
-   print("ragacam gaweda")
+   print("someting went wrong")
  
 
